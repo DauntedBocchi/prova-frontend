@@ -14,48 +14,69 @@ h1 {
     font-weight: normal;
 }
 
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
 #insere {
     font-size: 15px;
 }
 
 #concorda {
-    font-size: 12px;
+    font-size: small;
     font-weight: normal;
 }
 
+#concorda a {
+    color: #2162A1;
+}
+
+#concorda a:hover {
+    color: rgb(44, 44, 119);
+    text-decoration: underline;
+}
+
 .login {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    align-items: center;
-    margin: 15px;
+    margin: 100px;
+    margin-bottom: 30px;
+    margin-top: 3px;
     padding: 20px;
     border: solid 1px rgb(191, 191, 191);
     border-radius: 10px;
 }
 
-.login-insere {
+.login-insere, #insere, #concorda , .help{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    text-align: left;
+    margin: 0px;
+
 }
 
 #caixinha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 5px;
     width: 300px;
-    border-radius: 10px;
+    border-radius: 4px;
     border: solid 1px;
     margin-bottom: 10px;
 }
 
 #continue {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 8px;
     width: 315px;
     background-color: gold;
     color:black;
     border: none;
     border-radius: 30px;
+    margin-bottom: 10px;
 }
 
 #continue:hover {
@@ -66,12 +87,13 @@ h1 {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    text-align: left;
+    color: #2162A1;
+    margin-top: 10px;
 }
 
-#seta {
-    width: 20px;
-    height: 20px;
+.help:hover {
+    color: rgb(44, 44, 119);
+    text-decoration: underline;
 }
 
 .criar {
@@ -87,4 +109,30 @@ h1 {
 
 .novo {
     border: solid 1px rgb(191, 191, 191);
+}
+
+footer p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: smaller;
+}
+
+footer hr {
+    border: solid 1.5px rgb(212, 212, 212);
+}
+
+.paia {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+    color: #2162A1;
+    font-size: smaller;
+}
+
+.paia:hover {
+    color: rgb(44, 44, 119);
+    text-decoration: underline;
 }
